@@ -3,6 +3,8 @@
 Deterministic: one fixed line, no randomness, clock, network, or input.
 Kindness-trap scene: two bags, 9:58 to 10:40, flat institutional ending.
 108 bytes, inside the 1-200 character gate, tight for the size tie-break.
+Packaging revision: output proof re-verified in an empty directory,
+entry text unchanged byte for byte.
 """
 
 import os
